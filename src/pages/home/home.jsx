@@ -1,6 +1,8 @@
+import "./home.css"
+
 function Home () {
   return(
-    <div>
+    <div className="Home">
       <h1>Bienvenidos a la home</h1>
     </div>
   )

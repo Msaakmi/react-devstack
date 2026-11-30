@@ -1,13 +1,12 @@
 import { NavLink } from "react-router";
+import "./navbar.css"
 
 function Navbar () {
   return(
-    <nav>
-      <NavLink to="/">Home</NavLink>
-      <NavLink to="projects">Projects</NavLink>
-      <NavLink to="project-detail">Project Detail</NavLink>
-      <NavLink to="technologies">Technologies</NavLink>
-      <NavLink to="technology-detail">Technology Detail</NavLink>
+    <nav className="Navbar">
+      <NavLink className="a" to="/">Home</NavLink>
+      <NavLink className="a" to="projects">Projects</NavLink>
+      <NavLink className="a" to="technologies">Technologies</NavLink>
     </nav>
   )
 }
