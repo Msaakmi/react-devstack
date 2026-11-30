@@ -1,0 +1,49 @@
+.ProjectDetail{
+  padding: 100px;
+}
+
+.details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid rgb(114, 222, 255);
+    border-radius: 10px;
+    background-color: rgb(222, 243, 255);
+    box-shadow: 5px 5px 10px rgb(0, 93, 180);
+    width: 95%;
+    height: 400px;
+    transition: 0.2s ease-in-out;
+    margin: 20px;
+    padding: 20px;
+}
+
+.description{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.techs{
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+  gap: 20px;
+}
+.techspecs{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: aqua;
+}
+
+.center{
+  text-align: center;
+}
