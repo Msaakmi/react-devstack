@@ -1,7 +1,11 @@
 import { Link } from "react-router"
 import "./projects.css"
+import { useSearchParams } from "react-router"
 
-function Projects ({ projects }) {
+function Projects ({ projects, technologies }) {
+  const [searchParams, setSearchParams] = useSearchParams()
+
+  const techs = searchParams.get("tech")
   return (
     <div className="Projects">
       <h1>Projects</h1>

@@ -3,17 +3,21 @@ import "./projectDetail.css"
 
 function ProjectDetail ({ projects, technologies }) {
   const { projectId } = useParams()
-  const project = projects.find((project) => {
-    if(project.id === projectId){
-      return project
-    }
-  })
+  const project = projects.find((project) => project.id === projectId)
 
-  const projectTechs = technologies.filter(technology => {
-    if(project.technologies.includes(technology.id)){
-      return technology
-    }
-  })
+
+  if (!project) {
+    return (
+      <div>
+        <h1>Proyecto no encontrado</h1>
+        <Link to="/projects">Volver a los proyectos</Link>
+      </div>
+    )
+  }
+
+  const projectTechs = technologies.filter(technology => project.technologies.includes(technology.id))
+
+
 
   return(
     <div className="ProjectDetail">
@@ -32,6 +36,7 @@ function ProjectDetail ({ projects, technologies }) {
             <p>{tech.name}</p>
             <p>{tech.category}</p>
             <p className="center">{tech.description}</p>
+            <Link to={`/technologies/${tech.id}`}>Ves a la tech</Link>
             </div>
           ))}
         </div>
