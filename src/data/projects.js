@@ -1,0 +1,96 @@
+
+export const TECHNOLOGIES = [
+  {
+    id: 'react',
+    name: 'React',
+    category: 'Library',
+    icon: '⚛️',
+    description: 'Librería de JavaScript para crear interfaces de usuario.',
+  },
+  {
+    id: 'javascript',
+    name: 'JavaScript',
+    category: 'Language',
+    icon: '🟨',
+    description: 'Lenguaje de programación utilizado en el desarrollo web.',
+  },
+  {
+    id: 'css',
+    name: 'CSS',
+    category: 'Styling',
+    icon: '🎨',
+    description: 'Lenguaje utilizado para dar estilo a documentos HTML.',
+  },
+  {
+    id: 'nodejs',
+    name: 'Node.js',
+    category: 'Runtime',
+    icon: '🟢',
+    description: 'Entorno de ejecución de JavaScript fuera del navegador.',
+  },
+  {
+    id: 'mongodb',
+    name: 'MongoDB',
+    category: 'Database',
+    icon: '🍃',
+    description: 'Base de datos orientada a documentos.',
+  },
+  {
+    id: 'express',
+    name: 'Express',
+    category: 'Framework',
+    icon: '⚡',
+    description: 'Framework para construir servidores web con Node.js.',
+  },
+];
+
+export const PROJECTS = [
+  {
+    id: 'cineclub',
+    name: 'CineClub',
+    category: 'Frontend',
+    icon: '🎬',
+    description: 'Aplicación para consultar y filtrar películas.',
+    technologies: ['react', 'javascript', 'css'],
+  },
+  {
+    id: 'weatherapp',
+    name: 'WeatherApp',
+    category: 'Frontend',
+    icon: '🌤️',
+    description: 'Aplicación para consultar la previsión meteorológica.',
+    technologies: ['javascript', 'css'],
+  },
+  {
+    id: 'taskmanager',
+    name: 'TaskManager',
+    category: 'Fullstack',
+    icon: '📋',
+    description: 'Aplicación para gestionar tareas y proyectos.',
+    technologies: ['react', 'nodejs', 'express', 'mongodb'],
+  },
+  {
+    id: 'portfolio',
+    name: 'Portfolio',
+    category: 'Frontend',
+    icon: '💻',
+    description: 'Web personal para mostrar proyectos de desarrollo.',
+    technologies: ['react', 'css'],
+  },
+  {
+    id: 'bookapi',
+    name: 'BookAPI',
+    category: 'Backend',
+    icon: '📚',
+    description: 'API para gestionar una colección de libros.',
+    technologies: ['nodejs', 'express', 'mongodb'],
+  },
+  {
+    id: 'ironcontacts',
+    name: 'IronContacts',
+    category: 'Frontend',
+    icon: '👥',
+    description: 'Aplicación para gestionar una lista de contactos.',
+    technologies: ['react', 'javascript', 'css'],
+  },
+];
