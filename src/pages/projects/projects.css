@@ -33,3 +33,17 @@
 .icon{
   font-size: 48px;
 }
+
+.techBtn {
+  margin-right: 20px;
+  padding: 5px 20px;
+  background-color:  rgb(222, 243, 255);
+  border: 1px solid rgb(114, 222, 255);
+  border-radius: 10px;
+}
+.techBtn.active {
+  background-color:  rgb(51, 180, 255);
+}
+.techBtn:hover {
+  background-color:  rgb(134, 211, 255);
+}

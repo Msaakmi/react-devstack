@@ -5,10 +5,21 @@ import { useSearchParams } from "react-router"
 function Projects ({ projects, technologies }) {
   const [searchParams, setSearchParams] = useSearchParams()
 
-  const techs = searchParams.get("tech")
+  const selectedTech = searchParams.get("tech")
+
+  const handleTechs = (id) => {
+    setSearchParams({"tech": id})
+  }
   return (
     <div className="Projects">
       <h1>Projects</h1>
+      <div className="filters">
+        {technologies.map(technology => (
+          <button onClick={() => handleTechs(technology.id)} key={technology.id} className="techBtn">
+            {technology.name}
+          </button>
+        ))}
+      </div>
       <ul className="projectList">
         {projects.map(project => (
           <li key={project.id} className="projectInformation">
