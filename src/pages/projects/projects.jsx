@@ -10,25 +10,30 @@ function Projects ({ projects, technologies }) {
   const handleTechs = (id) => {
     setSearchParams({"tech": id})
   }
+
+  const visibleProjects = selectedTech ? projects.filter(project => project.technologies.includes(selectedTech)) : projects
   return (
     <div className="Projects">
       <h1>Projects</h1>
       <div className="filters">
         {technologies.map(technology => (
-          <button onClick={() => handleTechs(technology.id)} key={technology.id} className="techBtn">
+          <button onClick={() => handleTechs(technology.id)} key={technology.id} className={technology.id === selectedTech ? "techBtn active" : "techBtn"}>
             {technology.name}
           </button>
         ))}
+        <button onClick={() => setSearchParams({})} className={selectedTech === null ? "techBtn active" : "techBtn"}>Todas las techs</button>
       </div>
       <ul className="projectList">
-        {projects.map(project => (
-          <li key={project.id} className="projectInformation">
-            <span className="icon">{project.icon}</span>
-            <p><strong>{project.name}</strong></p>
-            <p>{project.category}</p>
-            <Link to={`/projects/${project.id}`}>Ver detalles</Link>
-          </li>
-        ))}
+        {visibleProjects.map(project => (
+            <li key={project.id} className="projectInformation">
+              <span className="icon">{project.icon}</span>
+              <p><strong>{project.name}</strong></p>
+              <p>{project.category}</p>
+              <Link to={`/projects/${project.id}`}>Ver detalles</Link>
+            </li>
+            )
+          )
+        }
       </ul>
     </div>
   )
