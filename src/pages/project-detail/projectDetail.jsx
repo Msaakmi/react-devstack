@@ -6,6 +6,8 @@ function ProjectDetail ({ projects, technologies }) {
   const project = projects.find((project) => project.id === projectId)
 
 
+
+
   if (!project) {
     return (
       <div>
@@ -36,7 +38,7 @@ function ProjectDetail ({ projects, technologies }) {
             <p>{tech.name}</p>
             <p>{tech.category}</p>
             <p className="center">{tech.description}</p>
-            <Link to={`/technologies/${tech.id}`}>Ves a la tech</Link>
+            <Link to={`/technologies/${tech.id}?from=${project.id}`}>Ves a la tech</Link>
             </div>
           ))}
         </div>

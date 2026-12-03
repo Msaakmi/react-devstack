@@ -18,9 +18,9 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects projects={PROJECTS} technologies={TECHNOLOGIES} />} />
         <Route path="/projects/:projectId" element={<ProjectDetail projects={PROJECTS} technologies={TECHNOLOGIES}/>} />
-        <Route path="/technologies" element={<Technologies />} />
+        <Route path="/technologies" element={<Technologies technologies={TECHNOLOGIES}/>} />
         <Route path="/technology" element={<Navigate to="/technologies" replace />} />
-        <Route path="/technologies/:techId" element={<TechnologyDetail />} />
+        <Route path="/technologies/:techId" element={<TechnologyDetail projects={PROJECTS} technologies={TECHNOLOGIES} />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </div>
